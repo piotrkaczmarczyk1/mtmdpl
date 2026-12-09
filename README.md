@@ -5,7 +5,7 @@ Szablon klasy LaTeX dla kierunku **Mikroelektronika w Technice i Medycynie (MTM)
 Oparty na [aghdpl v4.0](https://github.com/pkleczek-agh/aghdpl) autorstwa dr. Pawła Kłeczka i oryginalnym szablonie prof. Marcina Szpyrki.
 
 ## Status
-> Wersja: 1.0
+> Wersja: 1.0.1
 > Stabilna funkcjonalnie. Poprawki planowane tylko w przypadku zgłoszenia błędów, sugestii, lub zmian w wytycznych.
 
 ## Szybki start
@@ -80,7 +80,8 @@ Repozytorium zawiera zawiera:
     * redefinicja `\complexqty` ze względu na używany przez nie domyślnie tekstowy znak "-"
   * drobne zmiany w opisach i przykładach
 
-### v1.0.1-beta ###
-  * więcej niż dwa kolejne odnośniki bibliograficzne zostają zapisane w zakresie, nie po przecinku
+### v1.0.1 ###
+  * zmiana zapisu kolejnych trzech i więcej odnośników bibliograficznych na zakres (np. [1–3] zamiast [1,2,3])
   * dodane automatyczne sortowanie kolejności odnośników bibliograficznych 
-  * poprawy literówek i drobne zmiany w klasie
+  * poprawa literówek
+  * drobne zmiany w opisie klasy

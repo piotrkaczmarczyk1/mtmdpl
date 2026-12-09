@@ -11,11 +11,11 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\message{*** [mtmdpl.cls] ---  (PKa, AK, PK, GJN, MSz)  v1.0.1-beta <2026-10-21>  ***}
+\message{*** [mtmdpl.cls] ---  (PKa, AK, PK, GJN, MSz)  v1.0.1 <2026-10-21>  ***}
 
 \newif\ifpdflatex\pdflatexfalse
 \NeedsTeXFormat{LaTeX2e} %
-\ProvidesClass{mtmdpl}[2026/10/21 v1.0.1-beta MTM diploma class]
+\ProvidesClass{mtmdpl}[2026/10/21 v1.0.1 MTM diploma class]
 
 \RequirePackage{kvoptions}
 
